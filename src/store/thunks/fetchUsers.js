@@ -3,7 +3,7 @@ import axios from "axios";
 
 const fetchUsers = createAsyncThunk("users/fetchUsers", async () => {
   const response = await axios.get("http://localhost:3005/users");
-  await pause(90000); // DEV ONLY: Simulate network delay
+  await pause(1000); // DEV ONLY: Simulate network delay
   return response.data;
 });
 
