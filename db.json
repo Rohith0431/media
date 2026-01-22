@@ -1,26 +1,61 @@
 {
   "users": [
     {
-      "id": "25c0",
-      "name": "Vicki Raynor"
+      "id": "049b",
+      "name": "Sheri Rutherford"
     },
     {
-      "id": "4ddb",
-      "name": "Norma Keebler"
-    },
-    {
-      "id": "fedc",
-      "name": "Carol Daniel"
-    },
-    {
-      "id": "48f9",
-      "name": "Clint Harber"
-    },
-    {
-      "id": "f276",
-      "name": "Jeffrey Greenfelder V"
+      "id": "6527",
+      "name": "Warren Okuneva"
     }
   ],
-  "albums": [],
-  "photos": []
+  "albums": [
+    {
+      "id": "3b2b",
+      "userId": "049b",
+      "title": "Awesome Wooden Cheese"
+    },
+    {
+      "id": "3ab3",
+      "userId": "6527",
+      "title": "Small Gold Pizza"
+    },
+    {
+      "id": "acb8",
+      "userId": "049b",
+      "title": "Elegant Silk Mouse"
+    }
+  ],
+  "photos": [
+    {
+      "id": "9767",
+      "albumId": "3ab3",
+      "url": "https://avatars.githubusercontent.com/u/59084078"
+    },
+    {
+      "id": "1930",
+      "albumId": "3ab3",
+      "url": "https://avatars.githubusercontent.com/u/25982907"
+    },
+    {
+      "id": "2927",
+      "albumId": "3b2b",
+      "url": "https://avatars.githubusercontent.com/u/5196044"
+    },
+    {
+      "id": "10fb",
+      "albumId": "3b2b",
+      "url": "https://avatars.githubusercontent.com/u/77902565"
+    },
+    {
+      "id": "dfe0",
+      "albumId": "acb8",
+      "url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/30.jpg"
+    },
+    {
+      "id": "db59",
+      "albumId": "acb8",
+      "url": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/69.jpg"
+    }
+  ]
 }

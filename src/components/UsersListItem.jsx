@@ -3,13 +3,15 @@ import Button from "./Button";
 import ExpandablePanel from "./ExpandablePanel";
 import AlbumsList from "./AlbumsList";
 import { useThunk } from "../hooks/useThunk";
-import { removeUser } from "../store";
+import { removeUser, useRemoveAllAlbumsByUserMutation } from "../store";
 
 function UsersListItem({ user }) {
   const [doRemoveUser, isRemovingUser, removeUserError] = useThunk(removeUser);
+  const [removeAllAlbumsByUser] = useRemoveAllAlbumsByUserMutation();
 
   const handleUserRemove = (e) => {
     e.stopPropagation();
+    removeAllAlbumsByUser(user);
     doRemoveUser(user);
   };
 
